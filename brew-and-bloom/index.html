@@ -1,0 +1,781 @@
+<!--
+  ================================================================
+  BREW & BLOOM COFFEE — index.html
+  ================================================================
+  DEPLOY TO VERCEL:
+  1. Install Vercel CLI:  npm i -g vercel
+  2. Log in:             vercel login
+  3. From project root:  vercel
+  4. Framework: Other    Output directory: ./
+  5. Live at:            yourproject.vercel.app
+
+  OR: Push repo to GitHub → vercel.com/new → Import repo
+  ================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Brew &amp; Bloom Coffee — Where Every Cup Tells a Story | Lahore</title>
+  <meta name="description" content="Brew &amp; Bloom is Lahore's premier specialty coffee destination. Single-origin pour-overs, artisanal pastries, and a cozy workspace at Liberty Market, Gulberg III." />
+  <meta name="keywords" content="specialty coffee Lahore, coffee shop Lahore, Gulberg café, pour over Lahore, artisan coffee Pakistan, Brew and Bloom" />
+  <link rel="canonical" href="https://brewandbloom.pk/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:locale"      content="en_PK" />
+  <meta property="og:title"       content="Brew &amp; Bloom Coffee — Where Every Cup Tells a Story" />
+  <meta property="og:description" content="Lahore's finest specialty coffee. Single-origin pour-overs, artisan pastries, and a cozy workspace in Gulberg III." />
+  <meta property="og:url"         content="https://brewandbloom.pk/" />
+  <meta property="og:image"       content="https://brewandbloom.pk/og-image.jpg" />
+  <meta property="og:site_name"   content="Brew &amp; Bloom Coffee" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Brew &amp; Bloom Coffee, Lahore" />
+  <meta name="twitter:description" content="Single-origin pour-overs &amp; artisan pastries in the heart of Gulberg." />
+
+  <!-- Google Fonts — preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<!-- ================================================================
+     MOBILE OVERLAY
+================================================================ -->
+<div class="navbar__overlay" id="menuOverlay" aria-hidden="true"></div>
+
+<!-- ================================================================
+     MOBILE DRAWER
+================================================================ -->
+<nav
+  class="navbar__mobile"
+  id="mobileMenu"
+  aria-label="Mobile navigation"
+  aria-hidden="true"
+>
+  <a class="navbar__mobile-link" href="#menu"         >Menu</a>
+  <a class="navbar__mobile-link" href="#about"        >About</a>
+  <a class="navbar__mobile-link" href="#gallery"      >Gallery</a>
+  <a class="navbar__mobile-link" href="#testimonials" >Reviews</a>
+  <a class="navbar__mobile-link" href="#location"     >Contact</a>
+  <div class="navbar__mobile-cta">
+    <button class="btn btn--accent" data-modal="reserve">Reserve a Table</button>
+  </div>
+</nav>
+
+<!-- ================================================================
+     NAVBAR
+================================================================ -->
+<header class="navbar" id="navbar" role="banner">
+  <div class="container navbar__container">
+
+    <!-- Logo -->
+    <a class="navbar__logo" href="#" aria-label="Brew &amp; Bloom Coffee — home">
+      <div class="navbar__logo-mark" aria-hidden="true">☕</div>
+      <span class="navbar__logo-text">Brew &amp; <em>Bloom</em></span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="navbar__nav" aria-label="Primary navigation">
+      <a class="navbar__nav-link" href="#menu"        >Menu</a>
+      <a class="navbar__nav-link" href="#about"       >About</a>
+      <a class="navbar__nav-link" href="#gallery"     >Gallery</a>
+      <a class="navbar__nav-link" href="#location"    >Contact</a>
+    </nav>
+
+    <!-- CTA + hamburger -->
+    <div class="navbar__actions">
+      <button class="btn btn--accent" data-modal="reserve">Reserve a Table</button>
+      <button
+        class="navbar__hamburger"
+        id="hamburgerBtn"
+        aria-label="Toggle mobile menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ================================================================
+     HERO
+================================================================ -->
+<section class="hero" id="hero" aria-labelledby="hero-heading">
+
+  <!-- Layered gradient background — no images -->
+  <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+
+  <!-- CSS art: animated rings -->
+  <div class="hero__art" aria-hidden="true">
+    <div class="hero__art-ring"></div>
+    <div class="hero__art-ring-2"></div>
+    <div class="hero__art-glow"></div>
+    <div class="hero__art-core">☕</div>
+  </div>
+
+  <div class="container hero__container">
+    <div class="hero__content">
+
+      <div class="hero__eyebrow" aria-hidden="true">
+        <span class="hero__eyebrow-line"></span>
+        <span class="hero__eyebrow-text">Lahore's Finest Specialty Coffee</span>
+      </div>
+
+      <h1 class="hero__title" id="hero-heading">
+        <span class="hero__word">Where</span>
+        <span class="hero__word">Every</span>
+        <span class="hero__word">Cup</span>
+        <em><span class="hero__word">Tells</span>
+        <span class="hero__word">a</span>
+        <span class="hero__word">Story</span></em>
+      </h1>
+
+      <p class="hero__subtitle">
+        Single-origin pour-overs, slow-roasted in small batches. A sanctuary of craft and warmth in the heart of Gulberg, Lahore.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#menu"     class="btn btn--accent" >Explore Menu</a>
+        <a href="#location" class="btn btn--outline">Find Us</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="hero__scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+
+</section>
+
+<!-- ================================================================
+     ABOUT / STORY
+================================================================ -->
+<section class="about section" id="about" aria-labelledby="about-heading">
+  <div class="container">
+
+    <div class="about__grid">
+
+      <!-- CSS art visual -->
+      <div class="about__visual reveal">
+        <div class="about__image" role="img" aria-label="Illustration of a warm specialty coffee cup">
+          <span class="about__image-label">"Crafted with intention."</span>
+        </div>
+        <div class="about__badge" aria-label="5 plus years of craft">
+          <span class="about__badge-number">5+</span>
+          <span class="about__badge-label">Years of<br>Craft</span>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about__content">
+        <span class="eyebrow reveal">Our Story</span>
+        <h2 class="section__title reveal reveal--d1" id="about-heading">
+          Born From a<br><em style="font-style:italic">Love of Coffee</em>
+        </h2>
+        <p class="about__body reveal reveal--d2">
+          Brew &amp; Bloom began with a single dream: to bring <strong>world-class specialty coffee</strong> to the streets of Lahore. Founded in 2019 by two coffee-obsessed friends, we carved out a tiny corner of Liberty Market and turned it into the city's most beloved café.
+        </p>
+        <p class="about__body reveal reveal--d3">
+          We source our beans directly from <strong>single-origin farms</strong> across Ethiopia, Colombia, and Guatemala — roasting in small batches to preserve every subtle note. Every cup is a dialogue between grower and guest, translated by our baristas with care.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Three highlight cards -->
+    <div class="about__cards">
+      <div class="about__card reveal reveal--d1">
+        <span class="about__card-icon" aria-hidden="true">🌿</span>
+        <h3 class="about__card-title">Single Origin Beans</h3>
+        <p class="about__card-desc">Traceable, farm-direct sourcing from the world's finest growing regions.</p>
+      </div>
+      <div class="about__card reveal reveal--d2">
+        <span class="about__card-icon" aria-hidden="true">🔥</span>
+        <h3 class="about__card-title">Artisan Roast</h3>
+        <p class="about__card-desc">Small-batch roasting that honours the complexity of every harvest season.</p>
+      </div>
+      <div class="about__card reveal reveal--d3">
+        <span class="about__card-icon" aria-hidden="true">🪑</span>
+        <h3 class="about__card-title">Cozy Space</h3>
+        <p class="about__card-desc">Quiet corners, fast Wi-Fi, and golden light — your office away from the office.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================================================================
+     MENU HIGHLIGHTS
+================================================================ -->
+<section class="menu section" id="menu" aria-labelledby="menu-heading">
+  <div class="container">
+
+    <div class="menu__header">
+      <div>
+        <span class="eyebrow reveal">Our Menu</span>
+        <h2 class="section__title reveal reveal--d1" id="menu-heading">
+          Curated for<br>the Curious Palate
+        </h2>
+        <p class="section__subtitle reveal reveal--d2">Each recipe refined over hundreds of iterations, served with care.</p>
+      </div>
+      <div
+        class="menu__categories reveal reveal--d2"
+        role="tablist"
+        aria-label="Menu categories"
+      >
+        <button class="menu__cat-btn is-active" role="tab" aria-selected="true" >All</button>
+        <button class="menu__cat-btn"            role="tab" aria-selected="false">Hot Drinks</button>
+        <button class="menu__cat-btn"            role="tab" aria-selected="false">Cold Drinks</button>
+        <button class="menu__cat-btn"            role="tab" aria-selected="false">Pastries</button>
+      </div>
+    </div>
+
+    <div class="menu__grid" role="list">
+
+      <!-- Hot Drinks -->
+      <article class="menu__item reveal" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">☕</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Ethiopian Pour-Over</h3>
+            <span class="menu__item-price">Rs. 520</span>
+          </div>
+          <p class="menu__item-desc">Yirgacheffe beans brewed with precision — floral, bergamot, and a clean citrus finish.</p>
+          <span class="menu__item-tag menu__item-tag--popular">★ Best Seller</span>
+        </div>
+      </article>
+
+      <article class="menu__item reveal reveal--d1" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🥛</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Cortado</h3>
+            <span class="menu__item-price">Rs. 380</span>
+          </div>
+          <p class="menu__item-desc">Equal parts ristretto and steamed milk — short, sharp, and intensely satisfying.</p>
+          <span class="menu__item-tag">Classic</span>
+        </div>
+      </article>
+
+      <article class="menu__item reveal reveal--d2" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🌸</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Rose Cardamom Latte</h3>
+            <span class="menu__item-price">Rs. 490</span>
+          </div>
+          <p class="menu__item-desc">Espresso with house-made rose syrup and cardamom-scented milk foam.</p>
+          <span class="menu__item-tag menu__item-tag--new">✦ House Special</span>
+        </div>
+      </article>
+
+      <article class="menu__item reveal reveal--d3" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🫖</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Saffron Kashmiri Chai</h3>
+            <span class="menu__item-price">Rs. 350</span>
+          </div>
+          <p class="menu__item-desc">Pink-hued, topped with pistachios — a nod to Lahore's deep tea heritage.</p>
+          <span class="menu__item-tag menu__item-tag--new">✦ House Special</span>
+        </div>
+      </article>
+
+      <!-- Cold Drinks -->
+      <article class="menu__item reveal" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🧊</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Signature Cold Brew</h3>
+            <span class="menu__item-price">Rs. 450</span>
+          </div>
+          <p class="menu__item-desc">18-hour cold-steeped Colombian blend — velvety, bold, with dark chocolate undertones.</p>
+          <span class="menu__item-tag menu__item-tag--popular">★ Best Seller</span>
+        </div>
+      </article>
+
+      <article class="menu__item reveal reveal--d1" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🧋</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Dalgona Cold Milk</h3>
+            <span class="menu__item-price">Rs. 420</span>
+          </div>
+          <p class="menu__item-desc">Whipped coffee cloud over iced oat milk — visually stunning, utterly addictive.</p>
+          <span class="menu__item-tag menu__item-tag--new">✦ New</span>
+        </div>
+      </article>
+
+      <!-- Pastries -->
+      <article class="menu__item reveal reveal--d2" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🥐</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Almond Croissant</h3>
+            <span class="menu__item-price">Rs. 320</span>
+          </div>
+          <p class="menu__item-desc">Twice-baked with frangipane, finished with toasted flaked almonds and icing sugar.</p>
+          <span class="menu__item-tag">Pastry</span>
+        </div>
+      </article>
+
+      <article class="menu__item reveal reveal--d3" role="listitem">
+        <div class="menu__item-icon" aria-hidden="true">🍫</div>
+        <div class="menu__item-body">
+          <div class="menu__item-header">
+            <h3 class="menu__item-name">Dark Chocolate Brownie</h3>
+            <span class="menu__item-price">Rs. 280</span>
+          </div>
+          <p class="menu__item-desc">72% Valrhona chocolate, fudge-dense in the centre, with a paper-thin crisp edge.</p>
+          <span class="menu__item-tag">Pastry</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     GALLERY
+================================================================ -->
+<section class="gallery section" id="gallery" aria-labelledby="gallery-heading">
+  <div class="container">
+
+    <div class="text-center">
+      <span class="eyebrow reveal">The Experience</span>
+      <h2 class="section__title reveal reveal--d1" id="gallery-heading">
+        A Space Worth<br><em style="font-style:italic">Lingering In</em>
+      </h2>
+      <p class="section__subtitle reveal reveal--d2">
+        Where the light is golden, the music is soft, and time moves at your pace.
+      </p>
+    </div>
+
+    <div class="gallery__grid" role="list">
+
+      <div class="gallery__item gallery__item--1 reveal" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">☕</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">The perfect pour-over ritual</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--2 reveal reveal--d1" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">🥐</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">Freshly baked, every morning</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--3 reveal reveal--d2" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">🌿</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">Single-origin, farm to cup</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--4 reveal reveal--d1" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">🪴</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">Our favourite corner nook</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--5 reveal reveal--d2" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">🧊</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">Cold brew season, all year</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--6 reveal reveal--d3" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">✨</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">Morning light, warm cups</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--7 reveal reveal--d1" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">🌸</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">The Rose Cardamom Latte</span>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--8 reveal reveal--d2" role="listitem">
+        <div class="gallery__item-inner">
+          <span class="gallery__emoji" aria-hidden="true">🏙️</span>
+        </div>
+        <div class="gallery__item-overlay" aria-hidden="true">
+          <span class="gallery__item-caption">Liberty Market evenings</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     TESTIMONIALS
+================================================================ -->
+<section class="testimonials section" id="testimonials" aria-labelledby="reviews-heading">
+  <div class="container">
+
+    <div class="text-center">
+      <span class="eyebrow reveal">Testimonials</span>
+      <h2 class="section__title reveal reveal--d1" id="reviews-heading">
+        What Our Guests<br><em style="font-style:italic">Are Saying</em>
+      </h2>
+      <p class="section__subtitle reveal reveal--d2">Real stories from real coffee lovers across Lahore.</p>
+    </div>
+
+    <div class="testimonials__grid" role="list">
+
+      <article class="testimonial reveal reveal--d1" role="listitem">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+        </div>
+        <p class="testimonial__text">
+          "The Ethiopian pour-over changed the way I think about coffee. I've been to specialty cafés in London and this genuinely competes. The atmosphere is magazine-worthy — I've come every weekend for two years."
+        </p>
+        <div class="testimonial__author">
+          <div class="testimonial__avatar" aria-hidden="true">AK</div>
+          <div>
+            <div class="testimonial__name">Ayesha Khan</div>
+            <div class="testimonial__role">Architect, DHA Lahore</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial reveal reveal--d2" role="listitem">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+        </div>
+        <p class="testimonial__text">
+          "This is my office away from the office. Fast Wi-Fi, the most incredible Rose Cardamom Latte you'll ever taste, and staff who actually remember your order. Brew &amp; Bloom is Lahore's best kept secret — except everyone already knows."
+        </p>
+        <div class="testimonial__author">
+          <div class="testimonial__avatar" aria-hidden="true">ZM</div>
+          <div>
+            <div class="testimonial__name">Zaid Mirza</div>
+            <div class="testimonial__role">Freelance Designer, Gulberg</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial reveal reveal--d3" role="listitem">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+          <span class="testimonial__star">★</span>
+        </div>
+        <p class="testimonial__text">
+          "We held our team creative retreat here — booked the corner section. The staff were so accommodating, the Saffron Kashmiri Chai had the whole team in awe. Will absolutely return for every occasion."
+        </p>
+        <div class="testimonial__author">
+          <div class="testimonial__avatar" aria-hidden="true">SR</div>
+          <div>
+            <div class="testimonial__name">Sara Raza</div>
+            <div class="testimonial__role">Marketing Head, Lahore</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     LOCATION & HOURS
+================================================================ -->
+<section class="location section" id="location" aria-labelledby="location-heading">
+  <div class="container">
+
+    <div class="text-center">
+      <span class="eyebrow reveal">Visit Us</span>
+      <h2 class="section__title reveal reveal--d1" id="location-heading">
+        Find Your Favourite<br><em style="font-style:italic">New Corner</em>
+      </h2>
+      <p class="section__subtitle reveal reveal--d2">We're easy to find, hard to leave.</p>
+    </div>
+
+    <div class="location__grid">
+
+      <!-- Google Maps embed — Gulberg III, Lahore -->
+      <div class="location__map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.5793898624667!2d74.33982!3d31.51876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391904d21e2f62f7%3A0x12e44ab0c35e62a4!2sLiberty%20Market%2C%20Gulberg%20III%2C%20Lahore!5e0!3m2!1sen!2spk!4v1699999999999"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Brew &amp; Bloom Coffee location — Liberty Market, Gulberg III, Lahore"
+        ></iframe>
+      </div>
+
+      <!-- Details -->
+      <div class="location__details reveal reveal--d2">
+
+        <div class="location__address">
+          <div class="location__address-icon" aria-hidden="true">📍</div>
+          <div class="location__address-text">
+            <strong>Brew &amp; Bloom Coffee</strong>
+            Liberty Market, Gulberg III<br>
+            Lahore, Punjab 54000, Pakistan
+          </div>
+        </div>
+
+        <h3 class="hours__title">Opening Hours</h3>
+        <table class="hours__table" aria-label="Business opening hours">
+          <tbody>
+            <tr class="hours__row">
+              <td>Monday – Friday</td>
+              <td>8:00 am – 11:00 pm</td>
+            </tr>
+            <tr class="hours__row">
+              <td>Saturday</td>
+              <td>8:00 am – 11:00 pm</td>
+            </tr>
+            <tr class="hours__row">
+              <td>Sunday</td>
+              <td>10:00 am – 10:00 pm</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <a
+          class="location__phone"
+          href="tel:+923001234567"
+          aria-label="Call Brew and Bloom at +92 300 1234567"
+        >
+          <span class="location__phone-icon" aria-hidden="true">📞</span>
+          <div>
+            <div class="location__phone-label">Reservations &amp; Enquiries</div>
+            <div class="location__phone-number">+92 300 1234567</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+================================================================ -->
+<footer class="footer" id="footer" role="contentinfo">
+  <div class="container">
+
+    <div class="footer__top">
+
+      <!-- Brand -->
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <div class="navbar__logo-mark" aria-hidden="true">☕</div>
+          <span class="navbar__logo-text">Brew &amp; <em>Bloom</em></span>
+        </div>
+        <p class="footer__tagline">"Where Every Cup Tells a Story" — Liberty Market, Gulberg III, Lahore.</p>
+        <nav class="footer__socials" aria-label="Social media links">
+          <a class="footer__social" href="#" aria-label="Follow us on Instagram" rel="noopener noreferrer">📸</a>
+          <a class="footer__social" href="#" aria-label="Like us on Facebook"    rel="noopener noreferrer">👥</a>
+          <a class="footer__social" href="#" aria-label="Follow us on TikTok"    rel="noopener noreferrer">🎵</a>
+          <a class="footer__social" href="https://wa.me/923001234567" aria-label="WhatsApp us" rel="noopener noreferrer">💬</a>
+        </nav>
+      </div>
+
+      <!-- Explore links -->
+      <div>
+        <h4 class="footer__col-title">Explore</h4>
+        <nav class="footer__links" aria-label="Explore links">
+          <a class="footer__link" href="#about"       >Our Story</a>
+          <a class="footer__link" href="#menu"        >Menu</a>
+          <a class="footer__link" href="#gallery"     >Gallery</a>
+          <a class="footer__link" href="#testimonials">Reviews</a>
+          <a class="footer__link" href="#location"    >Location</a>
+        </nav>
+      </div>
+
+      <!-- Offerings -->
+      <div>
+        <h4 class="footer__col-title">Offerings</h4>
+        <nav class="footer__links" aria-label="Offerings">
+          <a class="footer__link" href="#menu">Pour-Over Bar</a>
+          <a class="footer__link" href="#menu">Cold Brew</a>
+          <a class="footer__link" href="#menu">Artisan Pastries</a>
+          <a class="footer__link" href="#menu">Chai &amp; Specials</a>
+          <a class="footer__link" href="#" data-modal="reserve">Table Reservations</a>
+        </nav>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="footer__col-title">Contact</h4>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon" aria-hidden="true">📍</span>
+          <span class="footer__contact-text">Liberty Market, Gulberg III, Lahore</span>
+        </div>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon" aria-hidden="true">📞</span>
+          <span class="footer__contact-text">+92 300 1234567</span>
+        </div>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon" aria-hidden="true">🕐</span>
+          <span class="footer__contact-text">Mon–Sat: 8am–11pm<br>Sun: 10am–10pm</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2025 Brew &amp; Bloom Coffee. All rights reserved.</p>
+      <nav class="footer__legal" aria-label="Legal links">
+        <a class="footer__legal-link" href="#">Privacy Policy</a>
+        <a class="footer__legal-link" href="#">Terms of Use</a>
+        <a class="footer__legal-link" href="#">Accessibility</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ================================================================
+     WHATSAPP FLOATING BUTTON
+================================================================ -->
+<a
+  class="whatsapp-btn"
+  href="https://wa.me/923001234567"
+  aria-label="Chat with us on WhatsApp"
+  target="_blank"
+  rel="noopener noreferrer"
+  title="WhatsApp us"
+>💬</a>
+
+<!-- ================================================================
+     RESERVATION MODAL
+================================================================ -->
+<div
+  class="modal-overlay"
+  id="reserveModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-title"
+  aria-hidden="true"
+>
+  <div class="modal">
+    <button class="modal__close" id="modalClose" aria-label="Close reservation form">✕</button>
+
+    <h2 class="modal__title" id="modal-title">Reserve Your Table</h2>
+    <p class="modal__subtitle">Secure your spot at Brew &amp; Bloom. We'll confirm within 2 hours.</p>
+
+    <form id="reserveForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="r-name">Full Name</label>
+          <input class="form-input" type="text"  id="r-name"  placeholder="Ayesha Khan"         required autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="r-phone">Phone</label>
+          <input class="form-input" type="tel"   id="r-phone" placeholder="+92 300 0000000"     required autocomplete="tel" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="r-date">Date</label>
+          <input class="form-input" type="date"  id="r-date"  required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="r-time">Time</label>
+          <input class="form-input" type="time"  id="r-time"  required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="r-guests">Guests</label>
+          <select class="form-input" id="r-guests" required>
+            <option value="">Select…</option>
+            <option>1 person</option>
+            <option>2 people</option>
+            <option>3–4 people</option>
+            <option>5–6 people</option>
+            <option>7+ people</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="r-occasion">Occasion</label>
+          <select class="form-input" id="r-occasion">
+            <option value="">Optional</option>
+            <option>Birthday</option>
+            <option>Business Meeting</option>
+            <option>Date</option>
+            <option>Team Outing</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="r-notes">Special Requests</label>
+        <textarea
+          class="form-input"
+          id="r-notes"
+          rows="2"
+          placeholder="Dietary needs, seating preferences, accessibility…"
+          style="resize: vertical;"
+        ></textarea>
+      </div>
+
+      <button type="submit" class="form-submit">Confirm Reservation ✦</button>
+    </form>
+  </div>
+</div>
+
+<!-- Scripts — deferred, no render-blocking -->
+<script src="js/main.js" defer></script>
+
+</body>
+</html>
